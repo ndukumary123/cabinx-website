@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://ndukumary123.github.io/cabinx-website/sitemap.xml
