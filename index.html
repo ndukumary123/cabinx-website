@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Cabinx Modern Furniture | Premium Furniture in Kenya</title>
+    <meta name="description" content="Cabinx Modern Furniture offers premium TV stands, coffee tables, office furniture, wardrobes, beds and modern home furniture across Kenya. Free delivery within Nairobi.">
+    <meta name="keywords" content="Cabinx, Furniture Kenya, TV Stand, Coffee Table, Office Furniture, Wardrobe, Bed, Nairobi Furniture, Modern Furniture">
+    <meta name="author" content="Mary Nduku">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B3C5D">
+    <meta name="google-site-verification" content="your-verification-code">
+    <meta name="google-site-verification" content="0LXVO_eOTLhKFvHY9lBjKozUZ4cfRD4JL1DU31FjKdQ" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Cabinx Modern Furniture | Premium Furniture in Kenya">
+    <meta property="og:description" content="Premium furniture for modern homes and offices. Discover beautifully crafted TV stands, sofas, coffee tables, wardrobes, beds and more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.cabinx.co.ke">
+    <meta property="og:image" content="https://i.ibb.co/yBZz69rb/logo-png.jpg">
+    <meta property="og:locale" content="en_KE">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://i.ibb.co/yBZz69rb/logo-png.jpg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FurnitureStore",
+      "name": "Cabinx Modern Furniture",
+      "image": "https://i.ibb.co/yBZz69rb/logo-png.jpg",
+      "description": "Premium furniture for modern homes and offices in Kenya.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nairobi",
+        "addressCountry": "KE"
+      },
+      "telephone": "+254759782011",
+      "email": "xcabin07@gmail.com",
+      "openingHours": ["Mo-Fr 08:00-18:00", "Sa 09:00-17:00"],
+      "priceRange": "$$"
+    }
+   
+    </script>
+</head>
+
+<body>
+
+    <!-- ============ LOADING SCREEN ============ -->
+    <div id="page-loader" class="page-loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Loading Cabinx...</p>
+        </div>
+    </div>
+
+    <!-- ============ SCROLL PROGRESS BAR ============ -->
+    <div id="progress-bar"></div>
+
+    <!-- ============ TOP ANNOUNCEMENT BAR ============ -->
+    <div class="top-bar">
+        <div class="top-left">
+            <span><i class="fas fa-truck"></i> Free Delivery Within Nairobi</span>
+            <span><i class="fas fa-shield-alt"></i> Premium Quality</span>
+        </div>
+        <div class="top-right">
+            <span><i class="fas fa-phone"></i> 0759782011</span>
+            <span><i class="fas fa-envelope"></i> xcabin07@gmail.com</span>
+        </div>
+    </div>
+
+    <!-- ============ HEADER & NAVIGATION ============ -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <a href="#home" class="logo" aria-label="Cabinx Home">
+                <img src="https://i.ibb.co/yBZz69rb/logo-png.jpg" alt="Cabinx Modern Furniture Logo" width="150" height="50">
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="search-btn" id="searchToggle" aria-label="Toggle Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="wishlist-btn" id="wishlistToggle" aria-label="Wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="wishlist-count" id="wishlistCount">0</span>
+                </button>
+                <button class="cart-btn" id="cartToggle" aria-label="Open Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+
+            <div class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============ SEARCH OVERLAY ============ -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <input type="text" id="globalSearch" placeholder="Search furniture..." aria-label="Search">
+            <button id="searchClose" aria-label="Close Search"><i class="fas fa-times"></i></button>
+        </div>
+    </div>
+
+    <!-- ============ WISHLIST SIDEBAR ============ -->
+    <div class="wishlist-overlay" id="wishlistOverlay"></div>
+    <div class="wishlist-sidebar" id="wishlistSidebar">
+        <div class="wishlist-header">
+            <h2><i class="fas fa-heart"></i> Your Wishlist</h2>
+            <button id="closeWishlist" aria-label="Close Wishlist">&times;</button>
+        </div>
+        <div id="wishlistItems">
+            <p class="empty-wishlist">Your wishlist is empty.</p>
+        </div>
+    </div>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text fade-in">
+                <span class="hero-tag">🏆 Premium Furniture Collection</span>
+                <h1>Design Your Dream Home<br>With Modern Furniture</h1>
+                <p>Discover beautifully crafted TV stands, sofas, coffee tables, office furniture, wardrobes, beds and dining sets designed for elegance, comfort and durability.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Shop Now</a>
+                    <a href="https://wa.me/254111216841?text=Hello%20Cabinx,%20I%20would%20like%20to%20request%20a%20quotation." class="btn btn-outline" target="_blank" rel="noopener">Get Free Quote</a>
+                </div>
+                <div class="hero-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span>Trusted by 500+ Happy Customers</span>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <img src="images/hero.jpg/kids-chest-drawer.jpg.jpeg"> 
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#categories" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- ============ FEATURED CATEGORIES ============ -->
+    <section class="categories section-padding" id="categories">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Browse Collections</span>
+                <h2 class="section-title">Shop By Category</h2>
+                <p class="section-desc">Explore our premium furniture collections designed to transform every space in your home and office.</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card fade-in" data-filter="bedroom">
+                    <img src="images/categories/chester-bed.jpg/chester-bed.jpg"> 
+                    <div class="category-overlay">
+                        <h3>Bedroom</h3>
+                        <a href="#products" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card fade-in" data-filter="living">
+                    <img src="images/categories/extended-tv-stand.jpg/extended-tv-stand.jpg">
+                    <div class="category-overlay">
+                        <h3>Living Room</h3>
+                        <a href="#products" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card fade-in" data-filter="office">
+                    <img src="images/categories/new born baby coat-wooden wardrope.jpg/new born baby coat-wooden wardrope.jpg">
+                    <div class="category-overlay">
+                        <h3>Bedroom</h3>
+                        <a href="#products" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card fade-in" data-filter="dining">
+                    <img src="images/categories/3 in 1 coffee-table.jpg/3 in 1 coffee-table.jpg"> 
+                    <div class="category-overlay">
+                        <h3>Living Room</h3>
+                        <a href="#products" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card fade-in" data-filter="kitchen">
+                    <img src="images/categories/book shelves.jpg/book shelves.jpg"> 
+                    <div class="category-overlay">
+                        <h3>Living Room</h3>
+                        <a href="#products" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card fade-in" data-filter="all">
+                    <img src="images/categories/tv-stand.jpg/tv-stand.jpg (2).jpeg" >
+                    <div class="category-overlay">
+                        <h3>Living Room</h3>
+                        <a href="#products" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PRODUCTS SECTION ============ -->
+    <section class="products-section section-padding" id="products">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Premium Collection</span>
+                <h2 class="section-title">Featured Furniture</h2>
+                <p class="section-desc">Explore our carefully selected furniture for homes, offices and commercial spaces.</p>
+            </div>
+
+            <div class="product-search fade-in">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="productSearch" placeholder="Search furniture by name..." aria-label="Search products">
+            </div>
+
+            <div class="product-filter fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="living">Living Room</button>
+                <button class="filter-btn" data-filter="bedroom">Bedroom</button>
+                <button class="filter-btn" data-filter="office">Office</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="kitchen">Kitchen</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically inserted by JavaScript -->
+            </div>
+
+            <div class="no-results" id="noResults">
+                <i class="fas fa-search"></i>
+                <h3>No products found</h3>
+                <p>Try a different search term or category.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-in">
+                    <img src="images/about.jpg/about.jpg.jpeg">
+                </div>
+                <div class="about-content fade-in">
+                    <span class="section-subtitle">About Cabinx</span>
+                    <h2 class="section-title">Crafting Modern Spaces Since 2016</h2>
+                    <p>At Cabinx Modern Furniture, we believe that every home deserves furniture that combines beauty, functionality, and durability. For over 10 years, we've been crafting premium furniture pieces that transform ordinary spaces into extraordinary living experiences.</p>
+                    <p>Our skilled artisans use only the finest materials, from solid hardwoods to premium fabrics, ensuring each piece meets our exacting standards of quality and design.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>10+ Years of Experience</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>500+ Happy Customers</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>12-Month Warranty</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Free Nairobi Delivery</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="why-us section-padding" id="why-us">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Why Choose Us</span>
+                <h2 class="section-title">Why Customers Love Cabinx</h2>
+                <p class="section-desc">We combine premium craftsmanship, modern designs and excellent customer service to create furniture you'll love.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card fade-in">
+                    <div class="why-icon"><i class="fas fa-couch"></i></div>
+                    <h3>Premium Quality</h3>
+                    <p>Built using durable materials for long-lasting performance that stands the test of time.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <div class="why-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Safe and reliable delivery across Kenya with free delivery within Nairobi.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <div class="why-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Professional Installation</h3>
+                    <p>We assemble and install selected furniture for your convenience at no extra cost.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Customer Support</h3>
+                    <p>Friendly support before and after your purchase via phone, email, or WhatsApp.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>12-Month Warranty</h3>
+                    <p>Every piece comes with a comprehensive warranty for your peace of mind.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <div class="why-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Custom Designs</h3>
+                    <p>Get furniture tailored to your exact specifications and space requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ STATS SECTION ============ -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box fade-in">
+                    <h2 class="counter" data-target="500">0</h2>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-box fade-in">
+                    <h2 class="counter" data-target="1200">0</h2>
+                    <p>Furniture Delivered</p>
+                </div>
+                <div class="stat-box fade-in">
+                    <h2 class="counter" data-target="50">0</h2>
+                    <p>Furniture Designs</p>
+                </div>
+                <div class="stat-box fade-in">
+                    <h2 class="counter" data-target="10">0</h2>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Gallery</span>
+                <h2 class="section-title">Furniture Inspiration</h2>
+                <p class="section-desc">Browse our portfolio of beautifully crafted furniture pieces in real customer spaces.</p>
+            </div>
+            <div class="gallery-grid">
+                <img src="images/gallery/gallery1.jpg/gallery1.jpg.jpeg">
+                <img src="images/gallery/gallery2.jpg/gallery2.jpg.jpeg">
+                <img src="images/gallery/gallery3.jpg/gallery3.jpg.jpeg">
+                <img src="images/gallery/gallery4.jpg/gallery4.jpg.jpeg">
+                <img src="images/gallery/gallery5.jpg/gallery5.jpg.jpeg">
+                <img src="images/gallery/gallery6.jpg/gallery6.jpg.jpeg"> 
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials section-padding" id="reviews">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-desc">Real stories from real customers who transformed their spaces with Cabinx.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The TV stand exceeded our expectations. Excellent quality and professional service. Delivery was on time and the installation team was very helpful."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JM</div>
+                        <div>
+                            <h4>James Mwangi</h4>
+                            <span>Nairobi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Beautiful office furniture. Delivery was fast and installation was smooth. Our office looks so professional now. Highly recommend Cabinx!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FW</div>
+                        <div>
+                            <h4>Faith Wanjiku</h4>
+                            <span>Kiambu</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Cabinx transformed our living room completely. The quality is outstanding and the customer service is top-notch. I highly recommend them."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">BO</div>
+                        <div>
+                            <h4>Brian Otieno</h4>
+                            <span>Kisumu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FAQ SECTION ============ -->
+    <section class="faq-section section-padding" id="faq">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-desc">Find answers to the most common questions about our furniture and services.</p>
+            </div>
+            <div class="faq-container fade-in">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer delivery outside Nairobi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We deliver across Kenya. Delivery within Nairobi is free, while delivery to other counties is charged based on distance and item size. Contact us for a custom quote.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your warranty policy?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All our furniture comes with a 12-month warranty covering manufacturing defects. Normal wear and tear is not covered. Contact us immediately if you notice any issues.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer custom furniture designs?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! We specialize in custom furniture tailored to your exact specifications. Share your requirements via WhatsApp or our contact form, and we'll provide a free quotation.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does delivery take?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Standard delivery within Nairobi takes 2-5 business days. Custom orders may take 7-14 days depending on complexity. We'll keep you updated throughout the process.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What payment methods do you accept?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept M-Pesa, bank transfers, and cash on delivery within Nairobi. For large orders, we offer flexible payment plans. Contact us for details.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer installation services?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We provide professional installation for selected furniture items at no extra cost within Nairobi. Our team will assemble and position your furniture perfectly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CALL TO ACTION ============ -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2>Ready to Transform Your Home?</h2>
+                <p>Let Cabinx help you create a beautiful, comfortable and functional space. Get a free quotation today!</p>
+                <div class="cta-buttons">
+                    <a href="#products" class="btn btn-primary">Shop Now</a>
+                    <a href="https://wa.me/254111216841?text=Hello%20Cabinx,%20I'd%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener" class="btn btn-outline">Get Free Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter section-padding">
+        <div class="container">
+            <div class="newsletter-content fade-in">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to receive updates on new furniture, discounts and exclusive offers.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-desc">Have questions? We'd love to hear from you. Reach out to us through any of the channels below.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p><a href="tel:+254759782011">0759782011</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p><a href="mailto:xcabin07@gmail.com">xcabin07@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/254111216841" target="_blank" rel="noopener">0759782011</a></p>
+                        </div>
+                    </div>
+                    <div class="business-hours">
+                        <h3><i class="fas fa-clock"></i> Opening Hours</h3>
+                        <p><strong>Monday - Friday:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Saturday:</strong> 9:00 AM - 5:00 PM</p>
+                        <p><strong>Sunday:</strong> Closed</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper fade-in">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required aria-label="Your name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required aria-label="Your email">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone" aria-label="Your phone">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required aria-label="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required aria-label="Your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="map-container fade-in">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255281.19036281522!2d36.70730724718999!3d-1.3028617999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1172d84d49a7%3A0xf7cf0254b297924c!2sNairobi!5e0!3m2!1sen!2ske!4v1234567890" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Cabinx Location Map"
+                    aria-label="Google Maps showing Nairobi location">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Cabinx</h3>
+                    <p>Premium modern furniture for homes and offices across Kenya. Quality, durability, and elegance in every piece.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://wa.me/254111216841" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#products">Shop</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#products">Living Room</a></li>
+                        <li><a href="#products">Bedroom</a></li>
+                        <li><a href="#products">Office</a></li>
+                        <li><a href="#products">Dining</a></li>
+                        <li><a href="#products">Kitchen</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                        <li><i class="fas fa-phone"></i> 0759782011</li>
+                        <li><i class="fas fa-envelope"></i> xcabin07@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cabinx Modern Furniture. All rights reserved. Designed by Mary Nduku.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ SHOPPING CART SIDEBAR ============ -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2><i class="fas fa-shopping-cart"></i> Your Cart</h2>
+            <button id="closeCart" aria-label="Close Cart">&times;</button>
+        </div>
+        <div id="cartItems">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <h3>Total: <span id="cartTotal">KSh 0</span></h3>
+            <button class="checkout-btn" id="checkoutBtn"><i class="fab fa-whatsapp"></i> Checkout via WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- ============ PRODUCT DETAILS MODAL ============ -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal" aria-label="Close Modal">&times;</span>
+            <div class="modal-image">
+                <img id="modalImage" src="" alt="Furniture Detail">
+            </div>
+            <div class="modal-details">
+                <h2 id="modalTitle"></h2>
+                <div class="modal-rating">★★★★★ <span class="review-count">(128 reviews)</span></div>
+                <h3 id="modalPrice"></h3>
+                <p id="modalDescription"></p>
+                <ul class="modal-features">
+                    <li><i class="fas fa-check-circle"></i> Premium Quality Wood</li>
+                    <li><i class="fas fa-check-circle"></i> Modern Elegant Finish</li>
+                    <li><i class="fas fa-check-circle"></i> 12 Months Warranty</li>
+                    <li><i class="fas fa-check-circle"></i> Free Delivery in Nairobi</li>
+                    <li><i class="fas fa-check-circle"></i> Professional Installation</li>
+                </ul>
+                <div class="modal-buttons">
+                    <button id="modalCartBtn" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    <a id="modalWhatsappBtn" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ GALLERY LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox" id="closeLightbox">&times;</span>
+        <img id="lightbox-img" src="" alt="Gallery Image Full">
+    </div>
+
+    <!-- ============ WHATSAPP FLOATING BUTTON ============ -->
+    <a href="https://wa.me/254111216841?text=Hello%20Cabinx,%20I%20would%20like%20to%20inquire%20about%20your%20furniture." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- ============ SCROLL TO TOP BUTTON ============ -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============ JAVASCRIPT ============ -->
+    <script src="script.js"></script>
+</body>
+</html>
