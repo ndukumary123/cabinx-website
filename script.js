@@ -95,44 +95,44 @@ const products = [
     },
     {
         id: 11,
-        name: "Modern TV Stand",
-        category: "living",
-        price: 7000,
-        image: "images/products/modern-tv-stand.jpg/modern-tv-stand.jpg",
+        name: "Wooden ironing board",
+        category: "Iron boards",
+        price: 2200,
+        image: "images/products/iron board1.jpg/iron board1.jpeg",
         badge: null,
         description: "A stylish TV stand with spacious storage shelves, premium wooden finish, and modern design suitable for contemporary living rooms."
     },
     {
         id: 12,
-        name: "6 fts Modern Executive oval TV stand ",
-        category: "living",
-        price: 10000,
-        image: "images/products/oval tv stand.jpg/oval tv stand.jpg",
+        name: "Metallic ironing board",
+        category: "Iron boards",
+        price: 3500,
+        image: "images/products/iron board2.jpg/iron board2.jpeg",
         badge: null,
         description: "Specially designed chest drawer for newborns, featuring smooth edges, safe materials, and convenient storage compartments."
     },
     {
         id: 13,
-        name: "White Executive Square Coffee Table",
-        category: "living",
-        price: 8000,
-        image: "images/products/white-square-coffee-table.jpg/white-square-coffee-table.jpg",
+        name: "Metallic ironing board",
+        category: "Iron boards",
+        price: 3300,
+        image: "images/products/iron board3.jpg/iron board3.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Specially designed chest drawer for newborns, featuring smooth edges, safe materials, and convenient storage compartments."
     },
      {
           id: 14,
-        name: "Executive white Coffee  Table With marble topping",
-        category: "living",
-        price: 8000,
-        image: "images/products/marble coffee table.jpg/marble coffee table.jpg",
+        name: "Foldable wooden ironing board",
+        category: "Iron boards",
+        price: 2500,
+        image: "images/products/iron board4.jpg/iron board4.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Specially designed chest drawer for newborns, featuring smooth edges, safe materials, and convenient storage compartments."
     },
       {
         id: 15,
         name: "Executive glass coffee  table",
-        category: "living",
+        category: "Iron boards",
         price: 3500,
         image: "images/products/glass coffee table.jpg/glass coffee table.jpg",
         badge: null,
