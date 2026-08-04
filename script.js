@@ -5,7 +5,7 @@ const products = [
     {
         id: 1,
         name: "Modern Geometric Zigzag Bookshelf",
-        category: "Living",
+        category: "Bookshelves",
         price: 4999,
         image: "images/products/bookshelf1.jpg/bookshelf1.jpeg",
 
@@ -15,7 +15,7 @@ const products = [
     {
         id: 2,
         name: "Tree-Shaped Open Bookshelf",
-        category: "Living",
+        category: "Book shelves",
         price: 5800,
         image: "images/products/bookshelf2.jpg/bookshelf2.jpeg",
         badge: "best",
@@ -24,7 +24,7 @@ const products = [
     {
         id: 3,
         name: "Rotating wooden bookshelf 3 tier",
-        category: "Living",
+        category: "Book shelves",
         price: 4500,
         image: "images/products/bookshelf3.jpg/bookshelf3.jpeg",
         badge: null,
@@ -33,7 +33,7 @@ const products = [
     {
         id: 4,
         name: "Set of 3 rotating wooden bookshelf",
-        category: "Living",
+        category: "Book shelves",
         price: 12000,
         image: "images/products/bookshelf4.jpg/bookshelf4.jpeg",
         badge: "sale",
@@ -42,7 +42,7 @@ const products = [
     {
         id: 5,
         name: "Modern 360 Degree Spinning Bookcase Tower – Perfect for Small Spaces",
-        category: "Living",
+        category: "Book  shelves",
         price: 9999,
         image: "images/products/bookshelf5.jpg/bookshelf5.jpeg",
         badge: null,
@@ -51,7 +51,7 @@ const products = [
     {
         id: 6,
         name: "Stylish Corner Bookcase Cabinet – Open Shelves + Hidden Storage",
-        category: "Living",
+        category: "Book shelves",
         price: 3999,
         image: "images/products/bookshelf6.jpg/bookshelf6.jpeg",
         badge: null,
@@ -60,7 +60,7 @@ const products = [
     {
         id: 7,
         name: "Modern Tree Bookshelf with Drawers",
-        category: "Living",
+        category: "Book shelves",
         price: 5999,
         image: "images/products/bookshelf7.jpg/bookshelf7.jpeg",
         badge: "new",
@@ -69,7 +69,7 @@ const products = [
     {
         id: 8,
         name: "Simple Corner Bookshelf",
-        category: "Living",
+        category: "Book shelves",
         price: 3800,
         image: "images/products/bookshelf8.jpg/bookshelf8.jpeg",
         badge: null,
@@ -78,7 +78,7 @@ const products = [
     {
         id: 9,
         name: "Contemporary Geometric Bookcase with Open Compartments ",
-        category: "Living",
+        category: "Book shelves",
         price: 6500,
         image: "images/products/bookshelf9.jpg/bookshelf9.jpeg",
         badge: null,
@@ -87,7 +87,7 @@ const products = [
     {
         id: 10,
         name: "Contemporary Geometric Bookcase with Open Compartments",
-        category: "Living",
+        category: "Book shelves",
         price:6499,
         image: "images/products/bookshelf10.jpg/bookshelf10.jpeg",
         badge: "best",
@@ -129,16 +129,234 @@ const products = [
         badge: null,
         description: "Specially designed chest drawer for newborns, featuring smooth edges, safe materials, and convenient storage compartments."
     },
-      {
+     
+     {
         id: 15,
-        name: "Executive glass coffee  table",
-        category: "Iron boards",
-        price: 3500,
-        image: "images/products/glass coffee table.jpg/glass coffee table.jpg",
+        name: "Nordic Multi-Tier bedroom/Living Room Storage Cabinet",
+        category: "Storage Cabinets",
+        price: 3999,
+        image: "images/products/living1.jpg/LIVING10.JPEG",
         badge: null,
         description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
-    }
-   
+    },
+     {
+        id: 16,
+        name: "Entryway console table",
+        category: "Console Tables",
+        price:  5999,
+        image: "images/products/living1.jpg/living1.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+     {
+        id: 17,
+        name: "Geometric console table",
+        category: "Console Tables",
+        price: 7500,
+        image: "images/products/living1.jpg/living2.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+
+    {
+        id: 18,
+        name: "White Finish 3 tier console entry table with 2 shelves and drawers",
+        category: "Console Tables",
+        price: 7500,
+        image: "images/products/living1.jpg/living3.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+     {
+        id: 19,
+        name: "2 tier console table",
+        category: "Console Tables",
+        price: 4999,
+        image: "images/products/living1.jpg/living4.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+     {
+        id: 20,
+        name: "3-tier console table",
+        category: "Console Tables",
+        price: 5999,
+        image: "images/products/living1.jpg/living5.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+     {
+        id: 21,
+        name: "Modern 2-Drawer Console Table",
+        category: "Console Tables",
+        price: 7000,
+        image: "images/products/living1.jpg/living6.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+     {
+        id: 22,
+        name: "Modern Staggered Console Table",
+        category: "Console Tables",
+        price: 7500,
+        image: "images/products/living1.jpg/living7.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+     {
+        id: 23,
+        name: "Staggered / Geometric Multi-level/gold",
+        category: "Console Tables",
+        price: 8000,
+        image: "images/products/living1.jpg/living8.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+     {
+        id: 24,
+        name: "Minimalist Open Shelf Console Table",
+        category: "Console Tables",
+        price: 5999,
+        image: "images/products/living1.jpg/living9.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 25,
+        name: "Bedside Table", 
+        category: "Bedside Tables",
+        price: 3500,
+        image: "images/products/bedside tables.jpg/BED1.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 26,
+        name: "White and brown bedside cabinet",
+        category: "Bedside Tables",
+        price: 4500,
+        image: "images/products/bedside tables.jpg/BED2.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 27,
+        name: "Gray and black bedside cabinet",
+        category: "Bedside Tables",
+        price: 4800,
+        image: "images/products/bedside tables.jpg/BED3.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 28,
+        name: "CabinX Nordic 4-piece bedroom set",
+        category: "Bedside Tables",
+        price: 16999,
+        image: "images/products/bedside tables.jpg/BED4.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 29,
+        name: "C-Shaped Mobile Side Table",
+        category: "Bedside Tables",
+        price: 2800,
+        image: "images/products/bedside tables.jpg/BED5.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 30,
+        name: "contemporary wooden nightstand with 2 drawers",
+        category: "Bedside Tables",
+        price: 5500,
+        image: "images/products/bedside tables.jpg/BED6.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 31,
+        name: "Modern Nordic Bedside Table with Drawer | Oak & white",
+        category: "Bedside Tables",
+        price: 4500,
+        image: "images/products/bedside tables.jpg/BED7.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    {
+        id: 32,
+        name: "NovaSleek Modern 2-Drawer Bedside Table",
+        category: "Bedside Tables",
+        price: 6999,
+        image: "images/products/bedside tables.jpg/BED8.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+    
+      {
+        id: 33,
+        name: "Modern 2-Drawer Bedside Table",
+        category: "Bedside Tables",
+        price: 3999,
+        image: "images/products/bedside tables.jpg/BED9.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+      {
+        id: 34,
+        name: "Bucket Flip Shoe Cabinet",
+        category: "Shoe Racks",
+        price: 3999,
+        image: "images/products/shoe racks.jpg/rack1.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+      {
+        id: 35,
+        name: "Modern shoe rack",
+        category: "Shoe Racks",
+        price: 3999,
+        image: "images/products/shoe racks.jpg/rack2.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+      {
+        id: 36,
+        name: "Custom shoe rack",
+        category: "Shoe Racks",
+        price: 3999,
+        image: "images/products/shoe racks.jpg/rack3.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+      {
+        id: 37,
+        name: "Modern 8-Tier X-Frame Shoe Rack",
+        category: "Shoe Racks",
+        price: 2999,
+        image: "images/products/shoe racks.jpg/rack4.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+      {
+        id: 38,
+        name: "Modern 3-Tier Shoe Rack – Stylish Wooden Shoe Organizer",
+        category: "Shoe Racks",
+        price: 2999,
+        image: "images/products/shoe racks.jpg/rack5.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
+      {
+        id: 39,
+        name: "Executive shoe rack",
+        category: "Shoe Racks",
+        price: 3999,
+        image: "images/products/shoe racks.jpg/rack6.jpeg",
+        badge: null,
+        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+    },
 ];
 
 /* =========================================
