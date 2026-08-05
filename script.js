@@ -549,92 +549,34 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    /* ---------- CATEGORY CARDS FILTER ---------- */
-    document.querySelectorAll('.category-card').forEach(card => {
-        card.addEventListener('click', () => {
+        /* ---------- CATEGORY CARDS FILTER ---------- */
+    document.querySelectorAll('.category-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            // 1. Stop the link from instantly jumping down
+            e.preventDefault(); 
+            
+            // 2. Find the parent card to get the correct filter category
+            const card = btn.closest('.category-card');
             const filter = card.getAttribute('data-filter');
+            
+            // 3. Update the filter buttons at the top to match
             filterBtns.forEach(b => {
                 b.classList.remove('active');
-                if (b.getAttribute('data-filter') === filter) b.classList.add('active');
+                if (b.getAttribute('data-filter') === filter) {
+                    b.classList.add('active');
+                }
             });
+            
+            // 4. Filter the products data
             const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+            
+            // 5. Re-draw the products grid
             renderProducts(filtered);
+            
+            // 6. NOW smoothly scroll down to the products section
             document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' });
         });
     });
-
-    /* ---------- WISHLIST ---------- */
-    let wishlist = JSON.parse(localStorage.getItem('cabinx-wishlist') || '[]');
-    const wishlistCount = document.getElementById('wishlistCount');
-    const wishlistSidebar = document.getElementById('wishlistSidebar');
-    const wishlistOverlay = document.getElementById('wishlistOverlay');
-    const wishlistToggle = document.getElementById('wishlistToggle');
-    const closeWishlist = document.getElementById('closeWishlist');
-    const wishlistItems = document.getElementById('wishlistItems');
-
-    function updateWishlistCount() {
-        if (wishlistCount) wishlistCount.textContent = wishlist.length;
-    }
-
-    function renderWishlist() {
-        if (!wishlistItems) return;
-        if (wishlist.length === 0) {
-            wishlistItems.innerHTML = '<p class="empty-wishlist">Your wishlist is empty.</p>';
-            return;
-        }
-        wishlistItems.innerHTML = wishlist.map(id => {
-            const product = products.find(p => p.id === id);
-            if (!product) return '';
-            return `
-                <div class="cart-item">
-                    <img src="${product.image}" alt="${product.name}">
-                    <div class="cart-item-details">
-                        <h4>${product.name}</h4>
-                        <p>KSh ${product.price.toLocaleString()}</p>
-                    </div>
-                    <button class="remove-item" data-id="${product.id}">&times;</button>
-                </div>
-            `;
-        }).join('');
-
-        wishlistItems.querySelectorAll('.remove-item').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const id = parseInt(btn.getAttribute('data-id'));
-                wishlist = wishlist.filter(wId => wId !== id);
-                localStorage.setItem('cabinx-wishlist', JSON.stringify(wishlist));
-                renderWishlist();
-                updateWishlistCount();
-                document.querySelectorAll(`.wishlist-toggle[data-id="${id}"]`).forEach(b => b.classList.remove('wishlisted'));
-            });
-        });
-    }
-
-    function toggleWishlist(id) {
-        const index = wishlist.indexOf(id);
-        if (index > -1) {
-            wishlist.splice(index, 1);
-        } else {
-            wishlist.push(id);
-        }
-        localStorage.setItem('cabinx-wishlist', JSON.stringify(wishlist));
-        updateWishlistCount();
-        renderWishlist();
-    }
-
-    if (wishlistToggle) wishlistToggle.addEventListener('click', () => {
-        renderWishlist();
-        wishlistSidebar?.classList.add('active');
-        wishlistOverlay?.classList.add('active');
-    });
-    if (closeWishlist) closeWishlist.addEventListener('click', () => {
-        wishlistSidebar?.classList.remove('active');
-        wishlistOverlay?.classList.remove('active');
-    });
-    if (wishlistOverlay) wishlistOverlay.addEventListener('click', () => {
-        wishlistSidebar?.classList.remove('active');
-        wishlistOverlay?.classList.remove('active');
-    });
-    updateWishlistCount();
 
     /* ---------- SHOPPING CART ---------- */
     let cart = JSON.parse(localStorage.getItem('cabinx-cart') || '[]');
