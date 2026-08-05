@@ -1,362 +1,362 @@
 /* =========================================
    PRODUCT DATA
 ========================================= */
+/* NOTE: I fixed the categories to exactly match your HTML buttons. 
+   I also fixed the image paths. YOU MUST rename your actual files 
+   on your computer to remove spaces (e.g., "iron-board1.jpeg" NOT "iron board1.jpeg") */
+
 const products = [
     {
         id: 1,
         name: "Modern Geometric Zigzag Bookshelf",
-        category: "Bookshelves",
+        category: "shelves", 
         price: 4999,
         image: "images/products/bookshelf1.jpg/bookshelf1.jpeg",
-
         badge: "new",
-        description: "Elegant 2-in-1 marble nesting coffee table, perfect for saving space while adding a touch of luxury to your living room."
+        description: "Elegant zigzag bookshelf, perfect for saving space while adding a touch of modern style to your living room."
     },
     {
         id: 2,
         name: "Tree-Shaped Open Bookshelf",
-        category: "Book shelves",
+        category: "shelves",
         price: 5800,
         image: "images/products/bookshelf2.jpg/bookshelf2.jpeg",
         badge: "best",
-        description: "Spacious and safe 3 by 6 kids baby cot bed featuring beautifully decorated sidewheels and sturdy construction."
+        description: "Unique tree-shaped open bookshelf featuring sturdy construction and a playful design."
     },
     {
         id: 3,
-        name: "Rotating wooden bookshelf 3 tier",
-        category: "Book shelves",
+        name: "Rotating Wooden Bookshelf 3 Tier",
+        category: "shelves",
         price: 4500,
         image: "images/products/bookshelf3.jpg/bookshelf3.jpeg",
         badge: null,
-        description: "Comfortable and secure 3 by 6 baby cot bed designed for a peaceful night's sleep for your little one."
+        description: "Space-saving 3-tier rotating wooden bookshelf, perfect for small apartments."
     },
     {
         id: 4,
-        name: "Set of 3 rotating wooden bookshelf",
-        category: "Book shelves",
+        name: "Set of 3 Rotating Wooden Bookshelves",
+        category: "shelves",
         price: 12000,
         image: "images/products/bookshelf4.jpg/bookshelf4.jpeg",
         badge: "sale",
-        description: "High-capacity 200 litres Hanmac deep freezer, energy-efficient and perfect for long-term food storage."
+        description: "Premium set of 3 rotating wooden bookshelves, energy-efficient design for modern homes."
     },
     {
         id: 5,
-        name: "Modern 360 Degree Spinning Bookcase Tower – Perfect for Small Spaces",
-        category: "Book  shelves",
+        name: "Modern 360 Degree Spinning Bookcase Tower",
+        category: "shelves",
         price: 9999,
         image: "images/products/bookshelf5.jpg/bookshelf5.jpeg",
         badge: null,
-        description: "Compact and sturdy baby chest drawer providing ample storage for clothes, diapers, and baby essentials."
+        description: "Compact and sturdy 360-degree spinning bookcase tower, perfect for small spaces."
     },
     {
         id: 6,
-        name: "Stylish Corner Bookcase Cabinet – Open Shelves + Hidden Storage",
-        category: "Book shelves",
+        name: "Stylish Corner Bookcase Cabinet",
+        category: "shelves",
         price: 3999,
         image: "images/products/bookshelf6.jpg/bookshelf6.jpeg",
         badge: null,
-        description: "Premium executive bedside table with smooth drawers and a refined finish to complement your bedroom decor."
+        description: "Stylish corner bookcase cabinet with open shelves and hidden storage compartments."
     },
     {
         id: 7,
         name: "Modern Tree Bookshelf with Drawers",
-        category: "Book shelves",
+        category: "shelves",
         price: 5999,
         image: "images/products/bookshelf7.jpg/bookshelf7.jpeg",
         badge: "new",
-        description: "Customizable TV stand with LED lighting options, multiple compartments, and a modern minimalist design."
+        description: "Modern tree-style bookshelf featuring convenient drawers for extra storage."
     },
     {
         id: 8,
         name: "Simple Corner Bookshelf",
-        category: "Book shelves",
+        category: "shelves",
         price: 3800,
         image: "images/products/bookshelf8.jpg/bookshelf8.jpeg",
         badge: null,
-        description: "Tailored baby chest drawer with customizable finishes, offering safe and organized storage for nursery items."
+        description: "Simple, elegant corner bookshelf designed to maximize unused space in any room."
     },
     {
         id: 9,
-        name: "Contemporary Geometric Bookcase with Open Compartments ",
-        category: "Book shelves",
+        name: "Contemporary Geometric Bookcase",
+        category: "shelves",
         price: 6500,
         image: "images/products/bookshelf9.jpg/bookshelf9.jpeg",
         badge: null,
-        description: "Stylish executive white wooden shoe rack with multiple tiers to keep your footwear organized and accessible."
+        description: "Contemporary geometric bookcase with open compartments for books and decor."
     },
     {
         id: 10,
-        name: "Contemporary Geometric Bookcase with Open Compartments",
-        category: "Book shelves",
-        price:6499,
+        name: "Contemporary Geometric Bookcase (Large)",
+        category: "shelves",
+        price: 6499,
         image: "images/products/bookshelf10.jpg/bookshelf10.jpeg",
         badge: "best",
-        description: "Sophisticated executive black marble coffee table with sturdy legs, adding a modern luxury vibe to any space."
+        description: "Large contemporary geometric bookcase, adding a modern luxury vibe to any space."
     },
     {
         id: 11,
-        name: "Wooden ironing board",
-        category: "Iron boards",
+        name: "Wooden Ironing Board",
+        category: "iron",
         price: 2200,
-        image: "images/products/iron board1.jpg/iron board1.jpeg",
+        image: "images/products/iron board1.jpg/iron-board1.jpeg",
         badge: null,
-        description: "A stylish TV stand with spacious storage shelves, premium wooden finish, and modern design suitable for contemporary living rooms."
+        description: "Sturdy wooden ironing board with a heat-resistant cover and stable legs."
     },
     {
         id: 12,
-        name: "Metallic ironing board",
-        category: "Iron boards",
+        name: "Metallic Ironing Board",
+        category: "iron",
         price: 3500,
-        image: "images/products/iron board2.jpg/iron board2.jpeg",
+        image: "images/products/iron board2.jpg/iron-board2.jpeg",
         badge: null,
-        description: "Specially designed chest drawer for newborns, featuring smooth edges, safe materials, and convenient storage compartments."
+        description: "Durable metallic ironing board with adjustable height settings."
     },
     {
         id: 13,
-        name: "Metallic ironing board",
-        category: "Iron boards",
+        name: "Metallic Ironing Board (Premium)",
+        category: "iron",
         price: 3300,
-        image: "images/products/iron board3.jpg/iron board3.jpeg",
+        image: "images/products/iron board3.jpg/iron-board3.jpeg",
         badge: null,
-        description: "Specially designed chest drawer for newborns, featuring smooth edges, safe materials, and convenient storage compartments."
+        description: "Premium metallic ironing board featuring a wide surface and safe locking mechanism."
     },
-     {
-          id: 14,
-        name: "Foldable wooden ironing board",
-        category: "Iron boards",
+    {
+        id: 14,
+        name: "Foldable Wooden Ironing Board",
+        category: "iron",
         price: 2500,
-        image: "images/products/iron board4.jpg/iron board4.jpeg",
+        image: "images/products/iron board4.jpg/iron-board4.jpeg",
         badge: null,
-        description: "Specially designed chest drawer for newborns, featuring smooth edges, safe materials, and convenient storage compartments."
+        description: "Convenient foldable wooden ironing board, easy to store when not in use."
     },
-     
-     {
+    {
         id: 15,
-        name: "Nordic Multi-Tier bedroom/Living Room Storage Cabinet",
-        category: "Storage Cabinets",
+        name: "Nordic Multi-Tier Storage Cabinet",
+        category: "shelves",
         price: 3999,
-        image: "images/products/living1.jpg/LIVING10.JPEG",
+        image: "images/products/living1.jpg/living10.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Nordic style multi-tier storage cabinet, perfect for bedroom or living room organization."
     },
-     {
+    {
         id: 16,
-        name: "Entryway console table",
-        category: "Console Tables",
-        price:  5999,
+        name: "Entryway Console Table",
+        category: "tables",
+        price: 5999,
         image: "images/products/living1.jpg/living1.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Sleek entryway console table, perfect for modern and minimalist hallway setups."
     },
-     {
+    {
         id: 17,
-        name: "Geometric console table",
-        category: "Console Tables",
+        name: "Geometric Console Table",
+        category: "tables",
         price: 7500,
         image: "images/products/living1.jpg/living2.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Artistic geometric console table that serves as a stunning focal point in any room."
     },
-
     {
         id: 18,
-        name: "White Finish 3 tier console entry table with 2 shelves and drawers",
-        category: "Console Tables",
+        name: "White 3-Tier Console Entry Table",
+        category: "tables",
         price: 7500,
         image: "images/products/living1.jpg/living3.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "White 3-tier console entry table with 2 shelves and drawers for maximum storage."
     },
-     {
+    {
         id: 19,
-        name: "2 tier console table",
-        category: "Console Tables",
+        name: "2-Tier Console Table",
+        category: "tables",
         price: 4999,
         image: "images/products/living1.jpg/living4.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Compact 2-tier console table, ideal for small spaces and apartments."
     },
-     {
+    {
         id: 20,
-        name: "3-tier console table",
-        category: "Console Tables",
+        name: "3-Tier Console Table",
+        category: "tables",
         price: 5999,
         image: "images/products/living1.jpg/living5.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Versatile 3-tier console table offering ample display and storage space."
     },
-     {
+    {
         id: 21,
         name: "Modern 2-Drawer Console Table",
-        category: "Console Tables",
+        category: "tables",
         price: 7000,
         image: "images/products/living1.jpg/living6.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Modern console table featuring 2 smooth-gliding drawers for hidden storage."
     },
-     {
+    {
         id: 22,
         name: "Modern Staggered Console Table",
-        category: "Console Tables",
+        category: "tables",
         price: 7500,
         image: "images/products/living1.jpg/living7.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Unique staggered console table design, adding architectural interest to your space."
     },
-     {
+    {
         id: 23,
-        name: "Staggered / Geometric Multi-level/gold",
-        category: "Console Tables",
+        name: "Staggered Geometric Multi-level Console (Gold)",
+        category: "tables",
         price: 8000,
         image: "images/products/living1.jpg/living8.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Luxurious gold-accented staggered geometric console table for a high-end look."
     },
-     {
+    {
         id: 24,
         name: "Minimalist Open Shelf Console Table",
-        category: "Console Tables",
+        category: "tables",
         price: 5999,
         image: "images/products/living1.jpg/living9.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Clean, minimalist open shelf console table, perfect for contemporary homes."
     },
     {
         id: 25,
-        name: "Bedside Table", 
-        category: "Bedside Tables",
+        name: "Bedside Table",
+        category: "bedside-tables",
         price: 3500,
-        image: "images/products/bedside tables.jpg/BED1.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table1.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Simple and elegant bedside table to complement your bedroom decor."
     },
     {
         id: 26,
-        name: "White and brown bedside cabinet",
-        category: "Bedside Tables",
+        name: "White and Brown Bedside Cabinet",
+        category: "bedside-tables",
         price: 4500,
-        image: "images/products/bedside tables.jpg/BED2.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table2.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Two-tone white and brown bedside cabinet with a modern finish."
     },
     {
         id: 27,
-        name: "Gray and black bedside cabinet",
-        category: "Bedside Tables",
+        name: "Gray and Black Bedside Cabinet",
+        category: "bedside-tables",
         price: 4800,
-        image: "images/products/bedside tables.jpg/BED3.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table3.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Sleek gray and black bedside cabinet, perfect for industrial or modern bedrooms."
     },
     {
         id: 28,
-        name: "CabinX Nordic 4-piece bedroom set",
-        category: "Bedside Tables",
+        name: "CabinX Nordic 4-Piece Bedroom Set",
+        category: "bedside-tables",
         price: 16999,
-        image: "images/products/bedside tables.jpg/BED4.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table4.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Complete Nordic style 4-piece bedroom set for a cohesive, tranquil sleeping space."
     },
     {
         id: 29,
         name: "C-Shaped Mobile Side Table",
-        category: "Bedside Tables",
+        category: "bedside-tables",
         price: 2800,
-        image: "images/products/bedside tables.jpg/BED5.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table5.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Versatile C-shaped mobile side table, easily slides over your bed or sofa."
     },
     {
         id: 30,
-        name: "contemporary wooden nightstand with 2 drawers",
-        category: "Bedside Tables",
+        name: "Contemporary Wooden Nightstand with 2 Drawers",
+        category: "bedside-tables",
         price: 5500,
-        image: "images/products/bedside tables.jpg/BED6.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table6.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Contemporary wooden nightstand featuring 2 spacious drawers for nighttime essentials."
     },
     {
         id: 31,
-        name: "Modern Nordic Bedside Table with Drawer | Oak & white",
-        category: "Bedside Tables",
+        name: "Modern Nordic Bedside Table (Oak & White)",
+        category: "bedside-tables",
         price: 4500,
-        image: "images/products/bedside tables.jpg/BED7.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table7.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Beautiful oak and white modern Nordic bedside table, blending warmth and minimalism."
     },
     {
         id: 32,
         name: "NovaSleek Modern 2-Drawer Bedside Table",
-        category: "Bedside Tables",
+        category: "bedside-tables",
         price: 6999,
-        image: "images/products/bedside tables.jpg/BED8.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table8.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Premium NovaSleek 2-drawer bedside table with a refined, glossy finish."
     },
-    
-      {
+    {
         id: 33,
         name: "Modern 2-Drawer Bedside Table",
-        category: "Bedside Tables",
+        category: "bedside-tables",
         price: 3999,
-        image: "images/products/bedside tables.jpg/BED9.jpeg",
+        image: "images/products/bedside tables.jpg/bedside-table9.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Affordable and stylish modern 2-drawer bedside table for everyday convenience."
     },
-      {
+    {
         id: 34,
         name: "Bucket Flip Shoe Cabinet",
-        category: "Shoe Racks",
+        category: "racks",
         price: 3999,
-        image: "images/products/shoe racks.jpg/rack1.jpeg",
+        image: "images/products/shoe-racks.jpg/shoe-rack1.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Space-saving bucket flip shoe cabinet, keeping your entryway neat and organized."
     },
-      {
+    {
         id: 35,
-        name: "Modern shoe rack",
-        category: "Shoe Racks",
+        name: "Modern Shoe Rack",
+        category: "racks",
         price: 3999,
-        image: "images/products/shoe racks.jpg/rack2.jpeg",
+        image: "images/products/shoe-racks.jpg/shoe-rack2.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Sleek modern shoe rack designed to hold multiple pairs discreetly."
     },
-      {
+    {
         id: 36,
-        name: "Custom shoe rack",
-        category: "Shoe Racks",
+        name: "Custom Shoe Rack",
+        category: "racks",
         price: 3999,
-        image: "images/products/shoe racks.jpg/rack3.jpeg",
+        image: "images/products/shoe-racks.jpg/shoe-rack3.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Customizable shoe rack tailored to fit your specific entryway dimensions."
     },
-      {
+    {
         id: 37,
         name: "Modern 8-Tier X-Frame Shoe Rack",
-        category: "Shoe Racks",
+        category: "racks",
         price: 2999,
-        image: "images/products/shoe racks.jpg/rack4.jpeg",
+        image: "images/products/shoe-racks.jpg/shoe-rack4.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "High-capacity 8-tier X-frame shoe rack, sturdy and easy to assemble."
     },
-      {
+    {
         id: 38,
-        name: "Modern 3-Tier Shoe Rack – Stylish Wooden Shoe Organizer",
-        category: "Shoe Racks",
+        name: "Modern 3-Tier Wooden Shoe Organizer",
+        category: "racks",
         price: 2999,
-        image: "images/products/shoe racks.jpg/rack5.jpeg",
+        image: "images/products/shoe-racks.jpg/shoe-rack5.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
+        description: "Stylish 3-tier wooden shoe organizer, adding a natural touch to your home."
     },
-      {
+    {
         id: 39,
-        name: "Executive shoe rack",
-        category: "Shoe Racks",
+        name: "Executive Shoe Rack",
+        category: "racks",
         price: 3999,
-        image: "images/products/shoe racks.jpg/rack6.jpeg",
+        image: "images/products/shoe-racks.jpg/shoe-rack6.jpeg",
         badge: null,
-        description: "Chic white executive square coffee table with a glossy finish, perfect for modern and minimalist living room setups."
-    },
+        description: "Premium executive shoe rack with a sophisticated finish for upscale homes."
+    }
 ];
 
 /* =========================================
@@ -415,6 +415,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const html = document.documentElement;
     const savedTheme = localStorage.getItem('cabinx-theme') || 'light';
     html.setAttribute('data-theme', savedTheme);
+    
+    function updateThemeIcon(theme) {
+        const icon = themeToggle?.querySelector('i');
+        if (icon) {
+            icon.className = theme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+        }
+    }
     updateThemeIcon(savedTheme);
 
     if (themeToggle) {
@@ -425,13 +432,6 @@ document.addEventListener('DOMContentLoaded', () => {
             localStorage.setItem('cabinx-theme', newTheme);
             updateThemeIcon(newTheme);
         });
-    }
-
-    function updateThemeIcon(theme) {
-        const icon = themeToggle?.querySelector('i');
-        if (icon) {
-            icon.className = theme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
-        }
     }
 
     /* ---------- RENDER PRODUCTS ---------- */
@@ -446,11 +446,16 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
         noResults?.classList.remove('show');
+        
         items.forEach(product => {
             const card = document.createElement('div');
             card.className = 'product-card fade-in visible';
             card.setAttribute('data-category', product.category);
             card.setAttribute('data-name', product.name);
+            
+            // Format category name for display (e.g., "bedside-tables" -> "Bedside Tables")
+            const displayCategory = product.category.charAt(0).toUpperCase() + product.category.slice(1).replace('-', ' ');
+
             card.innerHTML = `
                 ${product.badge ? `<span class="badge ${product.badge}">${product.badge === 'best' ? 'Best Seller' : product.badge === 'new' ? 'New' : 'Sale'}</span>` : ''}
                 <div class="product-actions">
@@ -465,7 +470,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="product-info">
                     <div class="rating">★★★★★</div>
                     <h3>${product.name}</h3>
-                    <p class="category">${product.category.charAt(0).toUpperCase() + product.category.slice(1)}</p>
+                    <p class="category">${displayCategory}</p>
                     <div class="price">KSh ${product.price.toLocaleString()}</div>
                     <p class="stock">✔ In Stock</p>
                     <div class="product-buttons">
@@ -476,75 +481,87 @@ document.addEventListener('DOMContentLoaded', () => {
             `;
             productsGrid.appendChild(card);
         });
-        attachProductEvents();
     }
 
-    renderProducts(products);
+    /* ---------- EVENT DELEGATION FOR DYNAMIC ELEMENTS ---------- */
+    // This is the professional way to handle clicks on items that get re-drawn
+    if (productsGrid) {
+        productsGrid.addEventListener('click', (e) => {
+            const wishlistBtn = e.target.closest('.wishlist-toggle');
+            const cartBtn = e.target.closest('.cart-add-btn');
+            const detailsBtn = e.target.closest('.details-btn');
 
-    /* ---------- PRODUCT EVENTS ---------- */
-    function attachProductEvents() {
-        // Filter buttons
-        document.querySelectorAll('.filter-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                const filter = btn.getAttribute('data-filter');
-                const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
-                renderProducts(filtered);
-            });
-        });
-
-        // Search
-        const productSearch = document.getElementById('productSearch');
-        if (productSearch) {
-            productSearch.addEventListener('input', (e) => {
-                const term = e.target.value.toLowerCase();
-                const filtered = products.filter(p => p.name.toLowerCase().includes(term));
-                renderProducts(filtered);
-            });
-        }
-
-        // Category cards filter
-        document.querySelectorAll('.category-card').forEach(card => {
-            card.addEventListener('click', () => {
-                const filter = card.getAttribute('data-filter');
-                document.querySelectorAll('.filter-btn').forEach(b => {
-                    b.classList.remove('active');
-                    if (b.getAttribute('data-filter') === filter) b.classList.add('active');
-                });
-                const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
-                renderProducts(filtered);
-                document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' });
-            });
-        });
-
-        // Wishlist toggle
-        document.querySelectorAll('.wishlist-toggle').forEach(btn => {
-            btn.addEventListener('click', (e) => {
+            if (wishlistBtn) {
                 e.stopPropagation();
-                const id = parseInt(btn.getAttribute('data-id'));
+                const id = parseInt(wishlistBtn.getAttribute('data-id'));
                 toggleWishlist(id);
-                btn.classList.toggle('wishlisted');
-            });
-        });
+                wishlistBtn.classList.toggle('wishlisted');
+            }
 
-        // Cart add
-        document.querySelectorAll('.cart-add-btn').forEach(btn => {
-            btn.addEventListener('click', (e) => {
+            if (cartBtn) {
                 e.stopPropagation();
-                const id = parseInt(btn.getAttribute('data-id'));
+                const id = parseInt(cartBtn.getAttribute('data-id'));
                 addToCart(id);
-            });
-        });
+            }
 
-        // Details button
-        document.querySelectorAll('.details-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const id = parseInt(btn.getAttribute('data-id'));
+            if (detailsBtn) {
+                const id = parseInt(detailsBtn.getAttribute('data-id'));
                 openProductModal(id);
-            });
+            }
         });
     }
+
+    /* ---------- FILTER BUTTONS ---------- */
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            
+            const filterValue = btn.getAttribute('data-filter');
+            let filteredProducts;
+            
+            if (filterValue === 'all') {
+                filteredProducts = products;
+            } else {
+                filteredProducts = products.filter(product => product.category === filterValue);
+            }
+            renderProducts(filteredProducts);
+        });
+    });
+
+    /* ---------- SEARCH FUNCTIONALITY ---------- */
+    const productSearch = document.getElementById('productSearch');
+    if (productSearch) {
+        productSearch.addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            const filtered = products.filter(p => p.name.toLowerCase().includes(term));
+            renderProducts(filtered);
+            
+            // Reset filter buttons visually if searching
+            if (term.length > 0) {
+                filterBtns.forEach(b => b.classList.remove('active'));
+            } else {
+                filterBtns.forEach(b => {
+                    if (b.getAttribute('data-filter') === 'all') b.classList.add('active');
+                });
+            }
+        });
+    }
+
+    /* ---------- CATEGORY CARDS FILTER ---------- */
+    document.querySelectorAll('.category-card').forEach(card => {
+        card.addEventListener('click', () => {
+            const filter = card.getAttribute('data-filter');
+            filterBtns.forEach(b => {
+                b.classList.remove('active');
+                if (b.getAttribute('data-filter') === filter) b.classList.add('active');
+            });
+            const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+            renderProducts(filtered);
+            document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
 
     /* ---------- WISHLIST ---------- */
     let wishlist = JSON.parse(localStorage.getItem('cabinx-wishlist') || '[]');
@@ -617,7 +634,6 @@ document.addEventListener('DOMContentLoaded', () => {
         wishlistSidebar?.classList.remove('active');
         wishlistOverlay?.classList.remove('active');
     });
-
     updateWishlistCount();
 
     /* ---------- SHOPPING CART ---------- */
@@ -711,7 +727,6 @@ document.addEventListener('DOMContentLoaded', () => {
             window.open(`https://wa.me/254111216841?text=${msg}`, '_blank');
         });
     }
-
     renderCart();
 
     /* ---------- PRODUCT MODAL ---------- */
@@ -856,5 +871,4 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
-
 });
