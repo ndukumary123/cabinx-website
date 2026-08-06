@@ -137,7 +137,7 @@ const products = [
         name: "Nordic Multi-Tier Storage Cabinet",
         category: "shelves",
         price: 3999,
-        image: "images/products/living1.jpg/living10.jpeg",
+        image: "images/products/living1.jpg/LIVING10.jpeg",
         badge: null,
         description: "Nordic style multi-tier storage cabinet, perfect for bedroom or living room organization."
     },
