@@ -549,17 +549,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-        /* ---------- CATEGORY CARDS FILTER ---------- */
-    document.querySelectorAll('.category-btn').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            // 1. Stop the link from instantly jumping down
+           /* ---------- CATEGORY CARDS FILTER ---------- */
+    // We attach the listener to the ENTIRE card, making the image, text, and icon all clickable
+    document.querySelectorAll('.category-card').forEach(card => {
+        card.addEventListener('click', (e) => {
+            // 1. Prevent any default link behavior
             e.preventDefault(); 
             
-            // 2. Find the parent card to get the correct filter category
-            const card = btn.closest('.category-card');
+            // 2. Get the filter category directly from the clicked card
             const filter = card.getAttribute('data-filter');
             
-            // 3. Update the filter buttons at the top to match
+            // 3. Update the filter buttons at the top to match the clicked category
             filterBtns.forEach(b => {
                 b.classList.remove('active');
                 if (b.getAttribute('data-filter') === filter) {
@@ -570,10 +570,10 @@ document.addEventListener('DOMContentLoaded', () => {
             // 4. Filter the products data
             const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
             
-            // 5. Re-draw the products grid
+            // 5. Re-draw the products grid with the filtered items
             renderProducts(filtered);
             
-            // 6. NOW smoothly scroll down to the products section
+            // 6. Smoothly scroll down to the products section
             document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' });
         });
     });
